@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+
+    <!-- Arquivo de estilo -->
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+    <!-- Menu fixo em todas as páginas -->
+    <header>
+        <nav class="menu">
+            <ul>
+                <li><a href="index.html">Sobre Mim</a></li>
+                <li><a href="formacao.html">Formação</a></li>
+                <li><a href="portfolio.html">Portfólio</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+
+            <!-- Botão modo claro/escuro -->
+            <button id="btn-tema">Alterar Tema</button>
+        </nav>
+        </header>
+
+    <!-- Conteúdo principal -->
+    <main>
+        <section class="caixa">
+            <h1>Contato</h1>
+
+            <form id="form-contato">
+                <label>Nome:</label>
+                <input type="text" id="nome">
+
+                <label>E-mail:</label>
+                <input type="email" id="email">
+
+                <label>Mensagem:</label>
+                <textarea id="mensagem"></textarea>
+
+                <button type="submit" class="btn-enviar">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Arquivo JavaScript -->
+    <script src="script.js"></script>
+    
+</body>
+</html>

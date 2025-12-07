@@ -1,0 +1,150 @@
+/*Estilos gerais*/
+
+body{
+    font-family: 'Poppins', Arial, sans-seif;
+    margin: 0;
+    background-color: var(--fundo);
+    color: var(--texto);
+}
+
+h1, h2, h3{
+    color: var(--titulo);
+    font-weight: 600;
+}
+
+/*Temas*/
+
+:root{
+    --fundo: #fdf7ff;
+    --texto: #4a4a4a;
+    --menu: #7b2cbf;
+    --menu-texto: #ffffff;
+    --titulo: #5a189a;
+    --borda-caixa: #9d4edd;
+    --botao: #7b2cbf;
+    --botao-hover: #9d4edd;
+}
+
+.dark{
+    --fundo: #1a0b2e;
+    --texto: #e8d7ff;
+    --menu: #240046;
+    --menu-texto: #e0caff;
+    --borda-caixa: #9d4edd;
+    --botao: #7b2cbf;
+    --botao-hover: #c77dff;
+}
+
+/*Menu*/
+
+.menu{
+    background-color: var(--menu);
+    color: var(--menu-texto);
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+.menu ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+    justify-content: center;
+}
+
+.menu a{
+    text-decoration: none;
+    color: var(--menu-texto);
+    font-weight: bold;
+}
+
+/*Caixa centralizada e com borda*/
+
+.caixa{
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    border: 2px solid var(--borda-caixa);
+    border-radius: 15px;
+    background-color: var(--fundo);
+    text-align: center;
+}
+
+.caixa p{
+    color: var(--texto);
+    text-align: justify;
+}
+
+.caixa ul{
+    color: var(--texto);
+    text-align: justify;
+}
+
+/*Conteúdo*/
+
+main{
+    padding: 20px;
+}
+
+/*Formulário*/
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 0 auto;
+    width: 100%;
+    max-width: 400px;
+}
+
+form label{
+    text-align: left;
+    font-weight: bold;
+}
+
+input, textarea{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+textarea{
+    resize: none;
+    height: 100px;
+}
+
+.btn-enviar{
+    padding: 10px;
+    background-color: var(--botao);
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-enviar:hover{
+    background-color: var(--botao-hover);
+}
+
+#btn-tema{
+    background-color: var(--botao);
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+#btn-tema:houver{
+    background-color: var(--botao-hover);
+}
